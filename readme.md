@@ -1,5 +1,5 @@
 # 🕶️ AR Glasses
-
+Original Repo : https://github.com/hiukim/mind-ar-js [i modified this repo]
 A simple Augmented Reality project built with JavaScript.  
 This project runs locally in your browser.
 
